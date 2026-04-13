@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thanks | Ankush Dwivedi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050508;
+      --bg2: #0d0d14;
+      --neon: #00f5c4;
+      --text: #e8e8f0;
+      --muted: #6b6b85;
+      --border: rgba(0,245,196,0.15);
+      --card: rgba(255,255,255,0.03);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background:
+        radial-gradient(circle at top right, rgba(0,245,196,0.12), transparent 32%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      color: var(--text);
+      font-family: 'Syne', sans-serif;
+    }
+
+    .card {
+      width: min(100%, 680px);
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin-bottom: 1rem;
+      color: var(--neon);
+      font-family: 'Space Mono', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.25rem;
+    }
+
+    h1 {
+      margin-bottom: 1rem;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1;
+    }
+
+    p {
+      margin: 0 auto 2rem;
+      max-width: 520px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    a {
+      display: inline-block;
+      padding: 0.9rem 1.8rem;
+      background: var(--neon);
+      color: var(--bg);
+      text-decoration: none;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">MESSAGE_RECEIVED</div>
+    <h1>Thanks for reaching out.</h1>
+    <p>Your message has been submitted successfully. Ankush will be able to review your details and get back to you soon.</p>
+    <a href="./index.html#contact">BACK TO SITE</a>
+  </main>
+</body>
+</html>
